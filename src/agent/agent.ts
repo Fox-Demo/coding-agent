@@ -38,6 +38,8 @@ export class Agent {
         }
 
         const toolResults: Anthropic.Beta.BetaToolResultBlockParam[] = [];
+
+        // 收集這一輪所有的工具結果
         for (const block of result.content) {
           switch (block.type) {
             case "text":
